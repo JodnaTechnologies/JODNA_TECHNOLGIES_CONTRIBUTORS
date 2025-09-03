@@ -33,6 +33,7 @@
 - **Abiola Ogunsola - [@OgunsolaAbiolaDaniel](https://github.com/OgunsolaAbiolaDaniel)** - Frontend Developer
 - **Umukoro Blessing Oghenekomeno- [@Blessingkeyz](https://github.com/blessingkeyz)** - Frontend Developer
 - **Zakari Adamu- [@Zakariadamu](https://github.com/zakariadamu)** - Frontend Developer
+- **Ugbe Adie - [@ugbeadie](https://github.com/ugbeadie)** - Frontend Developer
 
 ###
 
