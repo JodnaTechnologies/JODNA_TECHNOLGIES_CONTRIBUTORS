@@ -43,3 +43,4 @@
 - **Kowei Donald - [@dhonnie04](https://github.com/dhonnie04)** - Frontend Developer
 - **Francisca Chibuike- [@franciscaa11](https://github.com/franciscaa11)** - Frontend Developer
 - **Hillary Tyler- [@tylerhillary](https://github.com/tylerhillary)** - Frontend Developer
+- **Kalu Israel- [@kaluisrael613](https://github.com/just-kalwest)** - Frontend Developer
