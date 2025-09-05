@@ -18,6 +18,7 @@
 ### Team Members
 
 - **Divine Udise - [@Divine-offishal](https://github.com/Divine-offishal)** - Frontend Developer
+- **Arokoyu Olaniyi - [@Saiyan619](https://github.com/Saiyan619)** - Frontend Developer
 - **Sotonye Joe - [@sotonyejoe](https://github.com/sotonyejoe)** - Backend Developer
 - **Vivian Nzemeke - [@vivi](https://github.com/vivinero)** - Backend Developer
 - **Jude Odey - [@JudeOdey](https://github.com/odey123)** - Backend Developer
